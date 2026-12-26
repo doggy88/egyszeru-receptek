@@ -19,9 +19,9 @@
   };
 
   const cuisineSelect = document.getElementById('cuisine');
-  const cuisines = [...new Set(recipes.map(r => r.cuisine).filter(Boolean))].sort((a,b) => a.localeCompare(b, 'hu'));
+  const cuisines = [...new Set(recipes.flatMap(r => r.cuisines || []))].sort((a,b) => a.localeCompare(b, 'hu'));
   for (const cuisine of cuisines) cuisineSelect.add(new Option(cuisine, cuisine));
-  const matchesCuisine = recipe => !state.cuisine || recipe.cuisine === state.cuisine;
+  const matchesCuisine = recipe => !state.cuisine || recipe.cuisines?.includes(state.cuisine);
 
   const searchForm = document.getElementById('search-form');
   const searchInput = document.getElementById('recipe-search');
@@ -94,7 +94,8 @@
     image.decoding = 'async';
 
     const fallback = fallbackImage(recipe.category);
-    image.src = recipe.image || fallback;
+    // Keep the original URL in the catalogue for later rechecks.
+    image.src = recipe.imageUnavailable ? fallback : (recipe.image || fallback);
     image.addEventListener('error', () => {
       if (image.src !== fallback) image.src = fallback;
     }, { once: true });
@@ -142,7 +143,7 @@
     const query = normalize(state.query);
     return recipes.filter((recipe) => {
       const categoryMatches = state.category === 'Összes' || recipe.category === state.category;
-      const haystack = normalize(recipe.title + ' ' + recipe.subtitle + ' ' + recipe.category + ' ' + (recipe.cuisine || ''));
+      const haystack = normalize(recipe.title + ' ' + recipe.subtitle + ' ' + recipe.category + ' ' + (recipe.cuisines || []).join(' '));
       return matchesCuisine(recipe) && categoryMatches && (!query || haystack.includes(query));
     });
   };
@@ -263,8 +264,7 @@
   };
 
   const openRandomRecipe = () => {
-    const pool = filteredRecipes();
-    const source = pool;
+    const source = filteredRecipes();
     const recipe = source[Math.floor(Math.random() * source.length)];
     if (!recipe) return;
 
