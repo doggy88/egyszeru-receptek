@@ -8,9 +8,9 @@
     <title>Egyszerű Receptek – mit főzzek ma?</title>
     <link rel="shortcut icon" href="./Icon/favicon.ico" type="image/x-icon" />
     <link rel="stylesheet" href="./css/normalize.css" />
-    <link rel="stylesheet" href="./css/home.css?v=20260710-2" />
-    <script src="./data/recipes.js?v=20260710-2" defer></script>
-    <script src="./js/home.js?v=20260710-2" defer></script>
+    <link rel="stylesheet" href="./css/home.css?v=20261226-1" />
+    <script src="./data/recipes.js?v=20261226-1" defer></script>
+    <script src="./js/home.js?v=20261226-1" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -70,8 +70,13 @@
         <div class="shell category-panel">
           <div class="category-intro">
             <p class="eyebrow">Böngéssz hangulat szerint</p>
-            <h2>Öt kategória.<br />Egyetlen oldal.</h2>
-            <p>Válassz kategóriát, és a recepttár rögtön frissül.</p>
+            <h2>Mit főzzünk ma?</h2>
+            <p>Szűrj ételtípus és konyha szerint.</p>
+            <label for="cuisine">Konyha</label>
+            <select class="category-chip" id="cuisine">
+              <option value="">Minden konyha</option>
+            </select>
+            <p id="cuisine-note" hidden>A besorolás még nem teljes.</p>
           </div>
           <div class="category-list" id="category-list" aria-label="Receptkategóriák"></div>
         </div>
