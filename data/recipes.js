@@ -5,7 +5,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/amerikai-szaftos-tarja",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/Qe/7R/amerikai-szaftos-tarja.jpeg?w=640&h=480&fit=crop&s=0dee1c20992b0a346a73c65841d0245f"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/Qe/7R/amerikai-szaftos-tarja.jpeg?w=640&h=480&fit=crop&s=0dee1c20992b0a346a73c65841d0245f",
+    "cuisine": "Amerikai"
   },
   {
     "id": "almas-sertesragu-2",
@@ -29,7 +30,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/gyors-bolognai-spagetti",
-    "image": "https://kep.index.hu/1/0/1857/18576/185761/18576197_91d66836f8ae3f34f89ef57ab92f2b9e_wm.jpg"
+    "image": "https://kep.index.hu/1/0/1857/18576/185761/18576197_91d66836f8ae3f34f89ef57ab92f2b9e_wm.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "brassoi-apropecsenye-eredeti-5",
@@ -37,7 +39,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/borsos-brassoi-apropecsenye",
-    "image": "https://eszterlancfoz.blog.hu/media/image/brass%C3%B3i%20t%C3%A1ny%C3%A9ron.JPG"
+    "image": "https://eszterlancfoz.blog.hu/media/image/brass%C3%B3i%20t%C3%A1ny%C3%A9ron.JPG",
+    "cuisine": "Magyar"
   },
   {
     "id": "brassoi-apropecsenye-szaftos-6",
@@ -45,7 +48,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/szaftos-brassoi-apropecsenye",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/AM/Zr/szaftos-brassoi-apropecsenye.jpeg?w=640&h=640&fit=crop&s=bb2e9518b7a4a203425a185dae01686b"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/AM/Zr/szaftos-brassoi-apropecsenye.jpeg?w=640&h=640&fit=crop&s=bb2e9518b7a4a203425a185dae01686b",
+    "cuisine": "Magyar"
   },
   {
     "id": "tojasos-ragu-7",
@@ -61,7 +65,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=Vnfjf6YfR3Q",
-    "image": "https://streetkitchen.hu/wp-content/uploads/2017/10/boeuf-bourguignon-3-1.jpg"
+    "image": "https://streetkitchen.hu/wp-content/uploads/2017/10/boeuf-bourguignon-3-1.jpg",
+    "cuisine": "Francia"
   },
   {
     "id": "carbonara-spagetti-9",
@@ -69,7 +74,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/legegyszerubb-spaghetti-alla-carbonara",
-    "image": "https://www.mindmegette.hu/images/214/O/carbonara.jpg"
+    "image": "https://www.mindmegette.hu/images/214/O/carbonara.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "cezar-salis-csirke-10",
@@ -101,7 +107,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=KJ5HlyB5YoM",
-    "image": "https://streetkitchen.hu/wp-content/uploads/2018/06/csirke-korma-01.jpg"
+    "image": "https://streetkitchen.hu/wp-content/uploads/2018/06/csirke-korma-01.jpg",
+    "cuisine": "Indiai"
   },
   {
     "id": "gombas-csirke-ragu-14",
@@ -125,7 +132,8 @@ window.RECIPE_DATA = [
     "subtitle": "Chicken Tikka Masala",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=lnRmIKkGCIA",
-    "image": "https://littlesunnykitchen.com/wp-content/uploads/Chicke-tikka-masala-2-7.jpg"
+    "image": "https://littlesunnykitchen.com/wp-content/uploads/Chicke-tikka-masala-2-7.jpg",
+    "cuisine": "Indiai"
   },
   {
     "id": "chimichanga-17",
@@ -133,7 +141,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/chimichanga-marhaval",
-    "image": "https://assets.tmecosys.com/image/upload/t_web767x639/img/recipe/ras/Assets/2899dced-5a76-4d77-84d2-50271eb31070/Derivates/d3009809-4188-42ff-8c81-e787428d78b4.jpg"
+    "image": "https://assets.tmecosys.com/image/upload/t_web767x639/img/recipe/ras/Assets/2899dced-5a76-4d77-84d2-50271eb31070/Derivates/d3009809-4188-42ff-8c81-e787428d78b4.jpg",
+    "cuisine": "Mexikói"
   },
   {
     "id": "cigany-pecsenye-18",
@@ -141,7 +150,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://streetkitchen.hu/hust-hussal/ciganypecsenye-hagymas-burgonyaval/",
-    "image": "https://receptneked.hu/wp-content/uploads/2012/08/cig%C3%A1ny-pecsenye1.jpg"
+    "image": "https://receptneked.hu/wp-content/uploads/2012/08/cig%C3%A1ny-pecsenye1.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "cordon-bleu-19",
@@ -157,7 +167,8 @@ window.RECIPE_DATA = [
     "subtitle": "Cottage Pie",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/pasztorpite",
-    "image": "https://food-images.files.bbci.co.uk/food/recipes/classiccottagepie_90765_16x9.jpg"
+    "image": "https://food-images.files.bbci.co.uk/food/recipes/classiccottagepie_90765_16x9.jpg",
+    "cuisine": "Brit"
   },
   {
     "id": "csilisbab-21",
@@ -181,7 +192,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=4iJDKcL_IUE",
-    "image": "https://ocdn.eu/pulscms-transforms/1/NVUktkqTURBXy8zODBkMWQwNDQxOWFhMTUwMzQyMzk3OGQ3ZjcyMzI3Mi5qcGVnkZUCzQOlAMLD"
+    "image": "https://ocdn.eu/pulscms-transforms/1/NVUktkqTURBXy8zODBkMWQwNDQxOWFhMTUwMzQyMzk3OGQ3ZjcyMzI3Mi5qcGVnkZUCzQOlAMLD",
+    "cuisine": "Magyar"
   },
   {
     "id": "csirkes-burrito-24",
@@ -189,7 +201,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/burrito",
-    "image": "https://scm-assets.constant.co/scm/unilever/e9dc924f238fa6cc29465942875fe8f0/39acb0d0-feaa-4854-b22e-2367653e3351.jpg"
+    "image": "https://scm-assets.constant.co/scm/unilever/e9dc924f238fa6cc29465942875fe8f0/39acb0d0-feaa-4854-b22e-2367653e3351.jpg",
+    "cuisine": "Mexikói"
   },
   {
     "id": "csirkes-retes-25",
@@ -205,7 +218,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/feherboros-csirkes-gombas-rizotto",
-    "image": "https://kep.index.hu/1/0/3189/31897/318974/31897409_0f801924bd43ca7ae01cb3b708dbda78_wm.jpg"
+    "image": "https://kep.index.hu/1/0/3189/31897/318974/31897409_0f801924bd43ca7ae01cb3b708dbda78_wm.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "csirkes-tejszines-penne-27",
@@ -221,7 +235,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=1omxqhBXWC0",
-    "image": "https://i.ytimg.com/vi/A43FrxyjPf8/maxresdefault.jpg"
+    "image": "https://i.ytimg.com/vi/A43FrxyjPf8/maxresdefault.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "daralthussal-toltott-paprika-29",
@@ -229,7 +244,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=phE9nuY_4Ao",
-    "image": "https://www.recetin.com/wp-content/uploads/2013/05/pimientos_rellenos_carne_picada.jpg"
+    "image": "https://www.recetin.com/wp-content/uploads/2013/05/pimientos_rellenos_carne_picada.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "derelye-30",
@@ -237,7 +253,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/szilvalekvaros-derelye",
-    "image": "https://mesterszakacs.hu/receptkepek/800/600/lekvaros-derelye-7060.jpg"
+    "image": "https://mesterszakacs.hu/receptkepek/800/600/lekvaros-derelye-7060.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "disznoporkolt-31",
@@ -245,7 +262,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=dnJH1fBXzNM",
-    "image": "https://www.mindmegette.hu/images/215/O/sertesporkolt.jpg"
+    "image": "https://www.mindmegette.hu/images/215/O/sertesporkolt.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "edes-savanyu-csirke-32",
@@ -253,7 +271,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=puecPj0uNiQ",
-    "image": "https://kep.cdn.index.hu/1/0/4197/41970/419707/41970700_c44ea83034f93171d281a04570a9a899_wm.jpg"
+    "image": "https://kep.cdn.index.hu/1/0/4197/41970/419707/41970700_c44ea83034f93171d281a04570a9a899_wm.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "edesburgonyas-gnocchi-33",
@@ -261,7 +280,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.mindmegette.hu/edesburgonyas-gnocchi.recept/",
-    "image": "./recipe_pix/edesburgonyas_gnocchi.jpg"
+    "image": "./recipe_pix/edesburgonyas_gnocchi.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "egyben-sult-karaj-34",
@@ -277,7 +297,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=m0I4fuCeQhg",
-    "image": "https://brandsitesplatform-res.cloudinary.com/image/fetch/w_auto:100,c_scale,q_auto:eco,f_auto,fl_lossy,dpr_auto,e_sharpen:85/https://assets.brandplatform.generalmills.com%2F-%2Fmedia%2FProject%2FGMI%2Foldelpaso%2Foldelpaso-us%2FRecipes%2Feasy-beef-enchiladas.jpg%3Frev%3D5d01153a5d4e4e5bace661327f90099d"
+    "image": "https://brandsitesplatform-res.cloudinary.com/image/fetch/w_auto:100,c_scale,q_auto:eco,f_auto,fl_lossy,dpr_auto,e_sharpen:85/https://assets.brandplatform.generalmills.com%2F-%2Fmedia%2FProject%2FGMI%2Foldelpaso%2Foldelpaso-us%2FRecipes%2Feasy-beef-enchiladas.jpg%3Frev%3D5d01153a5d4e4e5bace661327f90099d",
+    "cuisine": "Mexikói"
   },
   {
     "id": "fajitas-36",
@@ -285,7 +306,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=FUj9DTTeFFk",
-    "image": "https://www.foodiecrush.com/fajita-seasoning/chicken-fajitas-foodiecrush-com-008/"
+    "image": "https://www.foodiecrush.com/fajita-seasoning/chicken-fajitas-foodiecrush-com-008/",
+    "cuisine": "Mexikói"
   },
   {
     "id": "fasirt-37",
@@ -301,7 +323,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=qHl1MoXPXz0",
-    "image": "https://kep.index.hu/1/0/3169/31692/316926/31692679_2432373_f07eca121b0bb60325222bd170bb9817_wm.jpg"
+    "image": "https://kep.index.hu/1/0/3169/31692/316926/31692679_2432373_f07eca121b0bb60325222bd170bb9817_wm.jpg",
+    "cuisine": "Brit"
   },
   {
     "id": "fokhagymas-parmezanos-teszta-39",
@@ -333,7 +356,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=NuOGVT4Ed0w",
-    "image": "https://www.kitchenkonfidence.com/wp-content/uploads/2021/04/Gnocchi-with-Tomato-Sauce-4.jpg"
+    "image": "https://www.kitchenkonfidence.com/wp-content/uploads/2021/04/Gnocchi-with-Tomato-Sauce-4.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "gombaporkolt-43",
@@ -341,7 +365,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/tejfolos-gombaporkolt",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/gL/bW/tejfolos-gombaporkolt.jpeg?w=640&h=640&fit=crop&s=84558f875c5ff1b938c280f781582735"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/gL/bW/tejfolos-gombaporkolt.jpeg?w=640&h=640&fit=crop&s=84558f875c5ff1b938c280f781582735",
+    "cuisine": "Magyar"
   },
   {
     "id": "gombas-sajtos-tepsis-hus-44",
@@ -365,7 +390,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/gombota",
-    "image": "https://i0.wp.com/vajling.hu/wp-content/uploads/2020/10/reszelt-teszta-gombota-glutenmentesen-recept-foto.jpg?resize=751%2C532&ssl=1"
+    "image": "https://i0.wp.com/vajling.hu/wp-content/uploads/2020/10/reszelt-teszta-gombota-glutenmentesen-recept-foto.jpg?resize=751%2C532&ssl=1",
+    "cuisine": "Magyar"
   },
   {
     "id": "gong-bao-csirke-mogyoros-47",
@@ -373,7 +399,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=3WA5owbTfVA",
-    "image": "https://soyricefire.com/wp-content/uploads/2014/03/Gong-Bao-Chicken.jpg"
+    "image": "https://soyricefire.com/wp-content/uploads/2014/03/Gong-Bao-Chicken.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "grizes-teszta-48",
@@ -381,7 +408,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/grizes-teszta-baracklekvarral",
-    "image": "https://img-global.cpcdn.com/recipes/f899e9bfd9a287da/1200x630cq70/photo.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/f899e9bfd9a287da/1200x630cq70/photo.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "gyros-49",
@@ -389,7 +417,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "./recipes/ebed/gyros_tal.html",
-    "image": "./recipe_pix/gyrostal.jpg"
+    "image": "./recipe_pix/gyrostal.jpg",
+    "cuisine": "Görög"
   },
   {
     "id": "gyros-pitaban-50",
@@ -397,7 +426,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://youtu.be/YVlIExa-xek",
-    "image": "https://kep.index.hu/1/0/4041/40419/404192/40419299_a315f7f2659081796284ed46e6f7d6bc_wm.jpg"
+    "image": "https://kep.index.hu/1/0/4041/40419/404192/40419299_a315f7f2659081796284ed46e6f7d6bc_wm.jpg",
+    "cuisine": "Görög"
   },
   {
     "id": "hagymakremes-ciganypecsenye-51",
@@ -405,7 +435,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/hagymakremes-ciganypecsenye",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/lz/7S/hagymakremes-ciganypecsenye.jpeg?w=640&h=480&fit=crop&s=54b6730aaba2245b53e2145b360f4c9d"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/lz/7S/hagymakremes-ciganypecsenye.jpeg?w=640&h=480&fit=crop&s=54b6730aaba2245b53e2145b360f4c9d",
+    "cuisine": "Magyar"
   },
   {
     "id": "hagymas-marha-rostelyos-52",
@@ -429,7 +460,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=wA-RAt_MNxc",
-    "image": "https://zestfulkitchen.com/wp-content/uploads/2019/11/asian-turkey-meatballs_for-web_cover-e1632017373689.jpg"
+    "image": "https://zestfulkitchen.com/wp-content/uploads/2019/11/asian-turkey-meatballs_for-web_cover-e1632017373689.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "hotpot-55",
@@ -437,7 +469,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "./recipes/ebed/hot_pot.html",
-    "image": "./recipe_pix/hotpot.jpg"
+    "image": "./recipe_pix/hotpot.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "hot-dog-56",
@@ -445,7 +478,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=_4PNV01J3dc",
-    "image": "https://potatorolls.com/wp-content/uploads/2020/10/Basic-Hot-Dogs2-960x640.jpg"
+    "image": "https://potatorolls.com/wp-content/uploads/2020/10/Basic-Hot-Dogs2-960x640.jpg",
+    "cuisine": "Amerikai"
   },
   {
     "id": "husos-palacsinta-57",
@@ -461,7 +495,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/illatos-omlos-csirkemell",
-    "image": "https://i.ytimg.com/vi/4V9oSJkzKV8/maxresdefault.jpg"
+    "image": "https://i.ytimg.com/vi/4V9oSJkzKV8/maxresdefault.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "kfc-csirke-59",
@@ -469,7 +504,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=XFm-MyHo0Ok",
-    "image": "https://www.mindmegette.hu/images/208/O/kfc-csirke.jpg"
+    "image": "https://www.mindmegette.hu/images/208/O/kfc-csirke.jpg",
+    "cuisine": "Amerikai"
   },
   {
     "id": "kinai-sult-teszta-csirkes-60",
@@ -477,7 +513,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=Ij3MP4gOvnQ",
-    "image": "https://www.thereciperebel.com/wp-content/uploads/2016/03/chicken-chow-mein-TRR-1200-21-of-31.jpg"
+    "image": "https://www.thereciperebel.com/wp-content/uploads/2016/03/chicken-chow-mein-TRR-1200-21-of-31.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "kung-pao-csirke-61",
@@ -485,7 +522,8 @@ window.RECIPE_DATA = [
     "subtitle": "Kung Pao Chicken",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=mQufT9XjimY",
-    "image": "https://cafedelites.com/wp-content/uploads/2018/04/Best-Kung-Pao-Chicken-IMAGE-2.jpg"
+    "image": "https://cafedelites.com/wp-content/uploads/2018/04/Best-Kung-Pao-Chicken-IMAGE-2.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "lasagne-62",
@@ -493,7 +531,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=SuqRisgZfrU",
-    "image": "https://i.pinimg.com/originals/27/34/67/27346795f69d82381f94fbda0bd02483.jpg"
+    "image": "https://i.pinimg.com/originals/27/34/67/27346795f69d82381f94fbda0bd02483.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "citromos-fokhagymas-ragacsos-csirke-63",
@@ -509,7 +548,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/rusztikus-tocsni",
-    "image": "https://www.mindmegette.hu/images/14/O/22441_repas-burgonyas-lepcsanka_n-201510170518.jpg"
+    "image": "https://www.mindmegette.hu/images/14/O/22441_repas-burgonyas-lepcsanka_n-201510170518.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "sajtos-makaroni-65",
@@ -533,7 +573,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/marhahusos-burrito",
-    "image": "./recipe_pix/marha_burrito.jpg"
+    "image": "./recipe_pix/marha_burrito.jpg",
+    "cuisine": "Mexikói"
   },
   {
     "id": "marhaporkolt-68",
@@ -541,7 +582,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=7Xzy9vr3HOU",
-    "image": "./recipe_pix/marhaporkolt.jpg"
+    "image": "./recipe_pix/marhaporkolt.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "meggyszosz-sult-hussal-69",
@@ -557,7 +599,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.mindmegette.hu/mexikoi-rizses-hus.recept/",
-    "image": "./recipe_pix/mexikoi_rizseshus.jpg"
+    "image": "./recipe_pix/mexikoi_rizseshus.jpg",
+    "cuisine": "Mexikói"
   },
   {
     "id": "mezes-mustaros-csirke-71",
@@ -597,7 +640,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=LgzudBvmd08",
-    "image": "./recipe_pix/nachos.jpg"
+    "image": "./recipe_pix/nachos.jpg",
+    "cuisine": "Mexikói"
   },
   {
     "id": "nudli-76",
@@ -605,7 +649,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/krumplis-nudli",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/tZ/1j/krumplis-nudli.jpeg?w=640&h=640&fit=crop&s=a3842c324a7bfc1e7fa7e0811f2ff12d"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/tZ/1j/krumplis-nudli.jpeg?w=640&h=640&fit=crop&s=a3842c324a7bfc1e7fa7e0811f2ff12d",
+    "cuisine": "Magyar"
   },
   {
     "id": "olaszos-tejszines-gombaszosz-spagettivel-77",
@@ -613,7 +658,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=HfgWufS9FSw",
-    "image": "./recipe_pix/tejszines-gomba-spagetti-tesztaval.jpeg"
+    "image": "./recipe_pix/tejszines-gomba-spagetti-tesztaval.jpeg",
+    "cuisine": "Olasz"
   },
   {
     "id": "pad-thai-78",
@@ -621,7 +667,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=Jnne-hzRUCA",
-    "image": "https://assets.tmecosys.com/image/upload/t_web767x639/img/recipe/ras/Assets/7DE647CE-2E09-4CBE-88EE-CFFCC70D7440/Derivates/F8CA1C89-596A-4EC0-9A63-6505DDBD528C.jpg"
+    "image": "https://assets.tmecosys.com/image/upload/t_web767x639/img/recipe/ras/Assets/7DE647CE-2E09-4CBE-88EE-CFFCC70D7440/Derivates/F8CA1C89-596A-4EC0-9A63-6505DDBD528C.jpg",
+    "cuisine": "Thai"
   },
   {
     "id": "paprikas-krumpli-79",
@@ -629,7 +676,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=5cMdOpwbdYM",
-    "image": "https://foodandwine.hu/wp-content/uploads/2019/05/riojana-800x675.jpg"
+    "image": "https://foodandwine.hu/wp-content/uploads/2019/05/riojana-800x675.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "paradicsom-szoszos-bazsalikomos-teszta-bekonnel-80",
@@ -669,7 +717,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=NgJ0knMHg8k",
-    "image": "./recipe_pix/pizza.jpg"
+    "image": "./recipe_pix/pizza.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "pulled-pork-85",
@@ -677,7 +726,8 @@ window.RECIPE_DATA = [
     "subtitle": "Tépett Malac",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=ijsJ2l9yqCc",
-    "image": "https://www.mindmegette.hu/images/199/O/pulled_pork.jpg"
+    "image": "https://www.mindmegette.hu/images/199/O/pulled_pork.jpg",
+    "cuisine": "Amerikai"
   },
   {
     "id": "quesadilla-86",
@@ -685,7 +735,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=sK48eO-Hi2k",
-    "image": "https://www.speed-fit.hu/wp-content/uploads/2022/04/2022-04-14-konnyen_elkeszitheto_csirkes_quesadilla1.jpg"
+    "image": "https://www.speed-fit.hu/wp-content/uploads/2022/04/2022-04-14-konnyen_elkeszitheto_csirkes_quesadilla1.jpg",
+    "cuisine": "Mexikói"
   },
   {
     "id": "rakott-krumpli-87",
@@ -693,7 +744,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/klasszikus-rakott-krumpli",
-    "image": "https://streetkitchen.hu/wp-content/uploads/2022/03/rakott-krumpli-1-scaled.jpg"
+    "image": "https://streetkitchen.hu/wp-content/uploads/2022/03/rakott-krumpli-1-scaled.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "rantott-hus-88",
@@ -709,7 +761,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/rantott-parizsi",
-    "image": "https://img-global.cpcdn.com/recipes/819ea8423613139e/680x482cq70/rantott-parizsi-recept-foto.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/819ea8423613139e/680x482cq70/rantott-parizsi-recept-foto.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "rantott-sajt-90",
@@ -749,7 +802,8 @@ window.RECIPE_DATA = [
     "subtitle": "Pásztor Pite",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=a3EYQARJkLk",
-    "image": "https://www.thewholesomedish.com/wp-content/uploads/2019/02/The-Best-Classic-Shepherds-Pie-550-500x500.jpg"
+    "image": "https://www.thewholesomedish.com/wp-content/uploads/2019/02/The-Best-Classic-Shepherds-Pie-550-500x500.jpg",
+    "cuisine": "Brit"
   },
   {
     "id": "shish-kebab-95",
@@ -765,7 +819,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/slambuc",
-    "image": "https://2.bp.blogspot.com/-KqYqmG5PYNs/Tgmt_PssrMI/AAAAAAAAD_A/aJJQe--SIKg/s1600/s%25C3%25BCti+4247.jpg"
+    "image": "https://2.bp.blogspot.com/-KqYqmG5PYNs/Tgmt_PssrMI/AAAAAAAAD_A/aJJQe--SIKg/s1600/s%25C3%25BCti+4247.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "sonkas-hagymas-tojasos-rakott-teszta-97",
@@ -789,7 +844,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/stefania-szelet",
-    "image": "./recipe_pix/stefania-szelet.jpeg"
+    "image": "./recipe_pix/stefania-szelet.jpeg",
+    "cuisine": "Magyar"
   },
   {
     "id": "ragacsos-mezes-malac-100",
@@ -805,7 +861,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=_n-etPBXtTs",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Traditional.Sunday.Roast-01.jpg"
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Traditional.Sunday.Roast-01.jpg",
+    "cuisine": "Brit"
   },
   {
     "id": "sult-csirke-comb-102",
@@ -845,7 +902,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=7hVjvdKWh9M",
-    "image": "https://www.kitchensanctuary.com/wp-content/uploads/2021/05/Szechuan-Chicken-Square-FS-18.jpg"
+    "image": "https://www.kitchensanctuary.com/wp-content/uploads/2021/05/Szechuan-Chicken-Square-FS-18.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "szecsuani-marha-107",
@@ -853,7 +911,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=ZAsMxY4VC2E",
-    "image": "https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/szechuan-beef-horizontal-1530892577.jpg"
+    "image": "https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/szechuan-beef-horizontal-1530892577.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "szekelykaposzta-108",
@@ -861,7 +920,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/szekelykaposzta-1",
-    "image": "https://kep.index.hu/1/0/3456/34564/345644/34564483_2646337_378bddc06540bc4d09864d4658e22607_wm.jpg"
+    "image": "https://kep.index.hu/1/0/3456/34564/345644/34564483_2646337_378bddc06540bc4d09864d4658e22607_wm.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "szezamos-kinai-csirke-109",
@@ -869,7 +929,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/kinai-szezammagos-csirke",
-    "image": "https://img-global.cpcdn.com/recipes/902691d3f0c124c4/1200x630cq70/photo.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/902691d3f0c124c4/1200x630cq70/photo.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "szilvasgomboc-110",
@@ -877,7 +938,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/expressz-szilvasgomboc-szilvasgomboc-2",
-    "image": "https://www.mindmegette.hu/images/23/O/31431_finom-szilvasgomboc_n-201510170726.jpg"
+    "image": "https://www.mindmegette.hu/images/23/O/31431_finom-szilvasgomboc_n-201510170726.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "szuzpecsenye-lecsos-burgonyaval-111",
@@ -885,7 +947,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/szuzpecsenye-lecsos-burgonyaval",
-    "image": "https://img-global.cpcdn.com/recipes/31b1a4af30860183/1200x630cq70/photo.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/31b1a4af30860183/1200x630cq70/photo.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "tarhonyas-sertesporkolt-112",
@@ -893,7 +956,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=J4uPHO2GUTM",
-    "image": "https://img-global.cpcdn.com/recipes/8a7e7d368876a451/1200x630cq70/photo.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/8a7e7d368876a451/1200x630cq70/photo.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "tatar-beefsteak-113",
@@ -925,7 +989,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=9QVF3au2SjQ",
-    "image": "https://streetkitchen.hu/wp-content/uploads/2022/01/teriyaki-csirkemell-2-1920x1280.jpg"
+    "image": "https://streetkitchen.hu/wp-content/uploads/2022/01/teriyaki-csirkemell-2-1920x1280.jpg",
+    "cuisine": "Japán"
   },
   {
     "id": "tesztasalata-117",
@@ -949,7 +1014,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/klasszikus-toltott-kaposzta",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/qN/ou/klasszikus-toltott-kaposzta.jpeg?w=640&h=360&fit=crop&s=d644d0f2313e6641857f0a1169106ba7"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/qN/ou/klasszikus-toltott-kaposzta.jpeg?w=640&h=360&fit=crop&s=d644d0f2313e6641857f0a1169106ba7",
+    "cuisine": "Magyar"
   },
   {
     "id": "toltott-sult-csirkecomb-120",
@@ -965,7 +1031,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/konnyu-puha-turogomboc",
-    "image": "https://kep.index.hu/1/0/3377/33771/337712/33771279_2586519_749deff37d032a2e06e78de181d09f53_wm.jpg"
+    "image": "https://kep.index.hu/1/0/3377/33771/337712/33771279_2586519_749deff37d032a2e06e78de181d09f53_wm.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "turos-csusza-122",
@@ -973,7 +1040,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=To4ea-D-IaM",
-    "image": "https://img-global.cpcdn.com/recipes/a434e9dbb2cb6428/680x482cq70/turos-csusza-felig-meddig-egeszsegesen-d-recept-foto.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/a434e9dbb2cb6428/680x482cq70/turos-csusza-felig-meddig-egeszsegesen-d-recept-foto.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "vega-lasagne-123",
@@ -981,7 +1049,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.youtube.com/watch?v=eCOKukbCaXs",
-    "image": "https://mentalfitnessguru.hu/wp-content/uploads/2019/03/vega-lasagne.jpg"
+    "image": "https://mentalfitnessguru.hu/wp-content/uploads/2019/03/vega-lasagne.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "vegetarianus-curry-124",
@@ -997,7 +1066,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Ebéd",
     "url": "https://www.nosalty.hu/recept/zsenge-borsofozelek",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/pp/I4/kremes-zoldborsofozelek.jpeg?w=640&h=480&fit=crop&s=90e93a7b3ee220dd5459a468417021c8"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/pp/I4/kremes-zoldborsofozelek.jpeg?w=640&h=480&fit=crop&s=90e93a7b3ee220dd5459a468417021c8",
+    "cuisine": "Magyar"
   },
   {
     "id": "teszta-paprikas-csirke-izu-szosszal-126",
@@ -1013,7 +1083,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=3TcAyFS_nZc",
-    "image": "./recipe_pix/gulyasleves.jpg"
+    "image": "./recipe_pix/gulyasleves.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "bableves-128",
@@ -1069,7 +1140,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=eGbrjSXFli4",
-    "image": "https://www.mindmegette.hu/images/26/O/34456_egyszeru-grizgaluskaleves_n-201510170815.jpg"
+    "image": "https://www.mindmegette.hu/images/26/O/34456_egyszeru-grizgaluskaleves_n-201510170815.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "gulyasleves-135",
@@ -1077,7 +1149,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.nosalty.hu/recept/gulyasleves-1",
-    "image": "https://www.mindmegette.hu/images/28/O/35995_gulyasleves_450-201510170842.jpg"
+    "image": "https://www.mindmegette.hu/images/28/O/35995_gulyasleves_450-201510170842.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "halaszle-136",
@@ -1085,7 +1158,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=qWgq1AtHrM4&t=0s",
-    "image": "https://www.mindmegette.hu/images/202/O/tiszai-halaszle2.jpg"
+    "image": "https://www.mindmegette.hu/images/202/O/tiszai-halaszle2.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "husgomboc-leves-137",
@@ -1109,7 +1183,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=br113e5gY6o",
-    "image": "https://csaladireceptkonyv.hu/storage/images/recipes/50306.jpg"
+    "image": "https://csaladireceptkonyv.hu/storage/images/recipes/50306.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "karfiolleves-140",
@@ -1141,7 +1216,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=OggkvcfEwGI",
-    "image": "https://kep.index.hu/1/0/2910/29100/291006/29100635_58f1195c3e2be378bcf9ce3aee9b398e_wm.jpg"
+    "image": "https://kep.index.hu/1/0/2910/29100/291006/29100635_58f1195c3e2be378bcf9ce3aee9b398e_wm.jpg",
+    "cuisine": "Kínai"
   },
   {
     "id": "komenyleves-144",
@@ -1149,7 +1225,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=vtbat3fSZsQ",
-    "image": "https://nagyikonyhatitkai.lapunk.hu/tarhely/nagyikonyhatitkai/kepek/201411/komenymagleves.jpg"
+    "image": "https://nagyikonyhatitkai.lapunk.hu/tarhely/nagyikonyhatitkai/kepek/201411/komenymagleves.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "krumplileves-145",
@@ -1165,7 +1242,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=ZJ04vwOsl8Q",
-    "image": "https://i0.wp.com/vajling.hu/wp-content/uploads/2020/06/e01bbe56-2f2b-4d0a-8910-fffec676b330.jpg?fit=1000%2C750&ssl=1"
+    "image": "https://i0.wp.com/vajling.hu/wp-content/uploads/2020/06/e01bbe56-2f2b-4d0a-8910-fffec676b330.jpg?fit=1000%2C750&ssl=1",
+    "cuisine": "Magyar"
   },
   {
     "id": "majgombocleves-147",
@@ -1173,7 +1251,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "./recipes/leves/majgomboc_leves.html",
-    "image": "./recipe_pix/majgomboc.JPG"
+    "image": "./recipe_pix/majgomboc.JPG",
+    "cuisine": "Magyar"
   },
   {
     "id": "minestoneleves-148",
@@ -1181,7 +1260,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=LLHT6Z--lbM",
-    "image": "https://img-global.cpcdn.com/recipes/886eac9939b57c0f/1200x630cq70/photo.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/886eac9939b57c0f/1200x630cq70/photo.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "paradicsomleves-149",
@@ -1205,7 +1285,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=l4QkfKt5s60",
-    "image": "https://img-global.cpcdn.com/recipes/77eb2c90c2256cef/400x400cq70/photo.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/77eb2c90c2256cef/400x400cq70/photo.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "tarkonyosraguleves-152",
@@ -1213,7 +1294,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Leves",
     "url": "https://www.youtube.com/watch?v=YvUB7_VOeEI",
-    "image": "https://csirkemell-receptek.hu/wp-content/uploads/2020/05/tarkonyos_raguleves_csirkemellbol.jpg"
+    "image": "https://csirkemell-receptek.hu/wp-content/uploads/2020/05/tarkonyos_raguleves_csirkemellbol.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "zellerkremleves-153",
@@ -1261,7 +1343,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Reggeli",
     "url": "https://www.mindmegette.hu/boseges-fogas-ami-estig-eltelit-a-tokeletes-angol-reggeli-titka-49820/",
-    "image": "https://kep.index.hu/1/0/3123/31235/312350/31235053_489c1e89cb76922152f914b48b7f1ac7_wm.jpg"
+    "image": "https://kep.index.hu/1/0/3123/31235/312350/31235053_489c1e89cb76922152f914b48b7f1ac7_wm.jpg",
+    "cuisine": "Brit"
   },
   {
     "id": "babkremes-sonkas-sajtos-gofri-159",
@@ -1309,7 +1392,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Reggeli",
     "url": "https://www.youtube.com/watch?v=7Xh2AR5gYgw",
-    "image": "https://jajabakes.com/wp-content/uploads/2019/05/egg-mayo-sandwich-2-720x720.jpg"
+    "image": "https://jajabakes.com/wp-content/uploads/2019/05/egg-mayo-sandwich-2-720x720.jpg",
+    "cuisine": "Brit"
   },
   {
     "id": "gombas-melegszendvicskrem-165",
@@ -1325,7 +1409,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Reggeli",
     "url": "https://youtu.be/CNpSIIcQ00Y?list=PLwAdRmP0Ovd_UyUq8FdJLhX-1hI743ETo&t=76",
-    "image": "https://www.walderwellness.com/wp-content/uploads/2019/10/Gourmet-Grilled-Cheese-Sandwich-Walder-Wellness-5-500x500.jpg"
+    "image": "https://www.walderwellness.com/wp-content/uploads/2019/10/Gourmet-Grilled-Cheese-Sandwich-Walder-Wellness-5-500x500.jpg",
+    "cuisine": "Amerikai"
   },
   {
     "id": "gyors-amerikai-palacsinta-167",
@@ -1333,7 +1418,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Reggeli",
     "url": "https://www.nosalty.hu/recept/gyors-amerikai-palacsinta",
-    "image": "./recipe_pix/amcsi_palacsinta.jpg"
+    "image": "./recipe_pix/amcsi_palacsinta.jpg",
+    "cuisine": "Amerikai"
   },
   {
     "id": "hagymas-bab-168",
@@ -1349,7 +1435,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Reggeli",
     "url": "https://www.youtube.com/watch?v=JAQhfRrDUg8&list=PLwAdRmP0Ovd_UyUq8FdJLhX-1hI743ETo&index=5",
-    "image": "https://i.ytimg.com/vi/MhjSAmtn6Ho/maxresdefault.jpg"
+    "image": "https://i.ytimg.com/vi/MhjSAmtn6Ho/maxresdefault.jpg",
+    "cuisine": "Japán"
   },
   {
     "id": "konzerv-melegszendvicskrem-170",
@@ -1373,7 +1460,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Reggeli",
     "url": "https://streetkitchen.hu/szendvicsek-es-burgerek/muffuletta/",
-    "image": "https://static01.nyt.com/images/2019/02/24/dining/muffaletta/merlin_150672987_2c385b61-c216-48a7-a273-80db45c78551-articleLarge.jpg"
+    "image": "https://static01.nyt.com/images/2019/02/24/dining/muffaletta/merlin_150672987_2c385b61-c216-48a7-a273-80db45c78551-articleLarge.jpg",
+    "cuisine": "Amerikai"
   },
   {
     "id": "pesztos-pulykas-grillszendvics-173",
@@ -1397,7 +1485,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Reggeli",
     "url": "https://streetkitchen.hu/alapkeszitmenyek/a-legegyszerubb-tepertokrem/",
-    "image": "https://kep.cdn.indexvas.hu/1/0/1577/15770/157702/15770231_088cbd60313626c1254ea446c5478b20_wm.jpg"
+    "image": "https://kep.cdn.indexvas.hu/1/0/1577/15770/157702/15770231_088cbd60313626c1254ea446c5478b20_wm.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "tonhal-salata-176",
@@ -1445,7 +1534,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://www.youtube.com/watch?v=xgnsr5jrecU",
-    "image": "https://rantotthuswokban.bmintbalazs.com/wp-content/uploads/amerikai_palacsinta_afonyaval.jpg"
+    "image": "https://rantotthuswokban.bmintbalazs.com/wp-content/uploads/amerikai_palacsinta_afonyaval.jpg",
+    "cuisine": "Amerikai"
   },
   {
     "id": "bagolyszem-182",
@@ -1461,7 +1551,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://www.nosalty.hu/recept/beigli-karacsonyra",
-    "image": "https://img-global.cpcdn.com/recipes/ca36dca4abd2e245/680x482cq70/beigli-recept-foto.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/ca36dca4abd2e245/680x482cq70/beigli-recept-foto.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "bukta-184",
@@ -1493,7 +1584,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://www.nosalty.hu/recept/gyors-nutellas-brownie",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/57/qq/gyors-nutellas-brownie.jpeg?w=640&h=640&fit=crop&s=e980f9ad54379f9ec2f9cf3d2c1f5171"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/57/qq/gyors-nutellas-brownie.jpeg?w=640&h=640&fit=crop&s=e980f9ad54379f9ec2f9cf3d2c1f5171",
+    "cuisine": "Amerikai"
   },
   {
     "id": "chocolate-fudge-cake-188",
@@ -1509,7 +1601,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://www.mindmegette.hu/citrom-tarte.recept/",
-    "image": "https://kencze.hu/wp-content/uploads/2021/01/Citrom-tart-05.jpg"
+    "image": "https://kencze.hu/wp-content/uploads/2021/01/Citrom-tart-05.jpg",
+    "cuisine": "Francia"
   },
   {
     "id": "csokibomba-190",
@@ -1549,7 +1642,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://www.mindmegette.hu/csoroge-fank.recept/",
-    "image": "./recipe_pix/csoroge.jpeg"
+    "image": "./recipe_pix/csoroge.jpeg",
+    "cuisine": "Magyar"
   },
   {
     "id": "daraloskeksz-195",
@@ -1621,7 +1715,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://www.nosalty.hu/recept/kakaos-csiga-kelt-tesztabol-doggy-da-cheftol",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/77/l8/kakaos-csiga-kelt-tesztabol-doggy-da-cheftol.jpeg?w=640&h=360&fit=crop&s=a9c42c501e13c5ef9ec83ea0ff2ec8db"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/77/l8/kakaos-csiga-kelt-tesztabol-doggy-da-cheftol.jpeg?w=640&h=360&fit=crop&s=a9c42c501e13c5ef9ec83ea0ff2ec8db",
+    "cuisine": "Magyar"
   },
   {
     "id": "karamellas-shortbread-204",
@@ -1653,7 +1748,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://cookpad.com/hu/receptek/8750251-langallo-hazi-kenyerlangos",
-    "image": "https://img-global.cpcdn.com/recipes/05281156b6e2eafd/680x482cq70/langallo-hazi-kenyerlangos-recept-foto.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/05281156b6e2eafd/680x482cq70/langallo-hazi-kenyerlangos-recept-foto.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "kepviselofank-208",
@@ -1661,7 +1757,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://cookpad.com/hu/receptek/11316585-kepviselofank",
-    "image": "https://img-global.cpcdn.com/recipes/f18fb4cab61296d1/1200x630cq70/photo.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/f18fb4cab61296d1/1200x630cq70/photo.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "kinder-bueno-szelet-209",
@@ -1701,7 +1798,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://www.mindmegette.hu/pehelykonnyu-burgonyas-pogacsa.recept/",
-    "image": "./recipe_pix/krumplis_pogi.jpg"
+    "image": "./recipe_pix/krumplis_pogi.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "kurtos-kalacs-214",
@@ -1709,7 +1807,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://streetkitchen.hu/pekseg/kurtoskalacs-sutoben/",
-    "image": "https://streetkitchen.hu/wp-content/uploads/2019/08/kurtos-kalacs-egyedi.jpg"
+    "image": "https://streetkitchen.hu/wp-content/uploads/2019/08/kurtos-kalacs-egyedi.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "langos-215",
@@ -1717,7 +1816,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://divany.hu/offline/2020/02/28/tokeletes-langos-recept/",
-    "image": "https://kep.index.hu/1/0/3166/31669/316690/31669061_2430695_ab0a2cfa00e217e2a3c7041176b570f4_wm.jpg"
+    "image": "https://kep.index.hu/1/0/3166/31669/316690/31669061_2430695_ab0a2cfa00e217e2a3c7041176b570f4_wm.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "linzer-216",
@@ -1748,7 +1848,7 @@ window.RECIPE_DATA = [
     "title": "Muffin",
     "subtitle": "",
     "category": "Desszert",
-    "url": "https://streetkitchen.hu/alapkeszitmenyek/a-legegyszerubb-tepertokrem/",
+    "url": "https://www.nosalty.hu/recept/legegyszerubb-muffin",
     "image": "https://image-api.nosalty.hu/nosalty/images/recipes/Xy/16/legegyszerubb-muffin.jpeg?w=640&h=480&fit=crop&s=e8723318b5f7b9be48652c5e42bb9a21"
   },
   {
@@ -1797,7 +1897,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://www.mindmegette.hu/piskota-csokiontettel.recept/",
-    "image": "./recipe_pix/menzas_piskota.jpg"
+    "image": "./recipe_pix/menzas_piskota.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "piskotatekercs-226",
@@ -1821,7 +1922,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://receptneked.hu/sos-sutemenyek/pihe-puha-pogacsa/",
-    "image": "https://receptneked.hu/wp-content/uploads/2014/06/Pihe-puha-pog%C3%A1csa.jpg"
+    "image": "https://receptneked.hu/wp-content/uploads/2014/06/Pihe-puha-pog%C3%A1csa.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "pudingos-almas-lepeny-229",
@@ -1852,7 +1954,7 @@ window.RECIPE_DATA = [
     "title": "Sajtos kifli",
     "subtitle": "",
     "category": "Desszert",
-    "url": "https://receptneked.hu/sos-sutemenyek/pihe-puha-pogacsa/",
+    "url": "https://www.nosalty.hu/recept/sajtos-vajas-kifli",
     "image": "https://image-api.nosalty.hu/nosalty/images/recipes/bB/JD/sajtos-vajas-kifli.jpeg?w=640&h=640&fit=crop&s=1c7598641f1cdb23634dec501a458892"
   },
   {
@@ -1893,7 +1995,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://cookpad.com/hu/receptek/13036210-somloi-galuska-szenhidrat-csokkentett",
-    "image": "https://img-global.cpcdn.com/recipes/31fc7a2624b2ee99/1200x630cq70/photo.jpg"
+    "image": "https://img-global.cpcdn.com/recipes/31fc7a2624b2ee99/1200x630cq70/photo.jpg",
+    "cuisine": "Magyar"
   },
   {
     "id": "sport-szelet-238",
@@ -1909,7 +2012,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://sobors.hu/receptek/tiramisu-tojas-nelkul-recept/",
-    "image": "https://kep.index.hu/1/0/3872/38724/387244/38724421_2953953_9d69b005425fa8fb1773771cdeee4f76_wm.jpg"
+    "image": "https://kep.index.hu/1/0/3872/38724/387244/38724421_2953953_9d69b005425fa8fb1773771cdeee4f76_wm.jpg",
+    "cuisine": "Olasz"
   },
   {
     "id": "turos-sajtos-240",
@@ -1941,7 +2045,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Desszert",
     "url": "https://www.nosalty.hu/recept/hagyomanyos-zserbo-viciko-konyhajabol",
-    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/CE/J9/hagyomanyos-zserbo-viciko-konyhajabol.jpeg?w=640&h=360&fit=crop&s=61300960afb01b24ba7b401d45d05f25"
+    "image": "https://image-api.nosalty.hu/nosalty/images/recipes/CE/J9/hagyomanyos-zserbo-viciko-konyhajabol.jpeg?w=640&h=360&fit=crop&s=61300960afb01b24ba7b401d45d05f25",
+    "cuisine": "Magyar"
   },
   {
     "id": "ranch-szosz-244",
@@ -1949,7 +2054,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Szósz",
     "url": "./recipes/sauce/ranch_sauce.html",
-    "image": "https://www.feastingathome.com/wp-content/uploads/2022/03/Ranch-Dressing-Recipe-9.jpg"
+    "image": "https://www.feastingathome.com/wp-content/uploads/2022/03/Ranch-Dressing-Recipe-9.jpg",
+    "cuisine": "Amerikai"
   },
   {
     "id": "rick-es-morty-szecsuani-szosz-245",
@@ -1957,7 +2063,8 @@ window.RECIPE_DATA = [
     "subtitle": "",
     "category": "Szósz",
     "url": "./recipes/sauce/rick_and_morty_sechuan_sauce.html",
-    "image": "https://desirerecipes.com/wp-content/uploads/2022/01/image-23-1.jpg.webp"
+    "image": "https://desirerecipes.com/wp-content/uploads/2022/01/image-23-1.jpg.webp",
+    "cuisine": "Amerikai"
   },
   {
     "id": "tartarmartas-246",
