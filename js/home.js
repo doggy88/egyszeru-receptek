@@ -13,9 +13,15 @@
 
   const state = {
     query: '',
+    cuisine: '',
     category: 'Összes',
     visible: PAGE_SIZE
   };
+
+  const cuisineSelect = document.getElementById('cuisine');
+  const cuisines = [...new Set(recipes.map(r => r.cuisine).filter(Boolean))].sort((a,b) => a.localeCompare(b, 'hu'));
+  for (const cuisine of cuisines) cuisineSelect.add(new Option(cuisine, cuisine));
+  const matchesCuisine = recipe => !state.cuisine || recipe.cuisine === state.cuisine;
 
   const searchForm = document.getElementById('search-form');
   const searchInput = document.getElementById('recipe-search');
@@ -136,8 +142,8 @@
     const query = normalize(state.query);
     return recipes.filter((recipe) => {
       const categoryMatches = state.category === 'Összes' || recipe.category === state.category;
-      const haystack = normalize(recipe.title + ' ' + recipe.subtitle + ' ' + recipe.category);
-      return categoryMatches && (!query || haystack.includes(query));
+      const haystack = normalize(recipe.title + ' ' + recipe.subtitle + ' ' + recipe.category + ' ' + (recipe.cuisine || ''));
+      return matchesCuisine(recipe) && categoryMatches && (!query || haystack.includes(query));
     });
   };
 
@@ -145,14 +151,17 @@
     const params = new URLSearchParams();
     if (state.query) params.set('q', state.query);
     if (state.category !== 'Összes') params.set('kategoria', state.category);
+    if (state.cuisine) params.set('konyha', state.cuisine);
     const query = params.toString();
     history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
   };
 
   const renderCategories = () => {
+    const group = recipes.filter(matchesCuisine);
+    document.getElementById('cuisine-note').hidden = !state.cuisine;
     const counts = Object.fromEntries(categoryOrder.map((category) => [
       category,
-      category === 'Összes' ? recipes.length : recipes.filter((recipe) => recipe.category === category).length
+      category === 'Összes' ? group.length : group.filter((recipe) => recipe.category === category).length
     ]));
 
     categoryList.replaceChildren(...categoryOrder.map((category) => {
@@ -206,6 +215,7 @@
       recipeGrid.replaceChildren(...shown.map(createCard));
     }
 
+    document.querySelectorAll('[data-random]').forEach(button => button.disabled = !matches.length);
     loadMoreButton.hidden = state.visible >= matches.length;
     updateUrl();
   };
@@ -254,7 +264,7 @@
 
   const openRandomRecipe = () => {
     const pool = filteredRecipes();
-    const source = pool.length ? pool : recipes;
+    const source = pool;
     const recipe = source[Math.floor(Math.random() * source.length)];
     if (!recipe) return;
 
@@ -299,6 +309,12 @@
     renderRecipes();
   };
 
+  cuisineSelect.addEventListener('change', () => {
+    state.cuisine = cuisineSelect.value;
+    state.visible = PAGE_SIZE;
+    render();
+  });
+
   searchInput.addEventListener('input', syncSearch);
   searchInput.addEventListener('search', syncSearch);
   searchInput.addEventListener('change', syncSearch);
@@ -328,6 +344,8 @@
 
   const params = new URLSearchParams(location.search);
   state.query = params.get('q') || '';
+  if (cuisines.includes(params.get('konyha'))) state.cuisine = params.get('konyha');
+  cuisineSelect.value = state.cuisine;
   const requestedCategory = params.get('kategoria');
   if (categoryOrder.includes(requestedCategory)) state.category = requestedCategory;
   searchInput.value = state.query;
