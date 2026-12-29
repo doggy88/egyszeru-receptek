@@ -1,6 +1,6 @@
 import React,{useEffect,useRef,useState} from 'react'
 import {createRoot} from 'react-dom/client'
-import {Heart,Sun,Moon,Shuffle,ArrowLeft,ArrowUpRight,Search,X,Coffee,BookOpen,Home,Printer} from 'lucide-react'
+import {Heart,Sun,Moon,Shuffle,ArrowLeft,ArrowUpRight,Search,X,Utensils,Globe,ChevronDown,BookOpen,Home,Printer} from 'lucide-react'
 import './style.css'
 
 type Recipe={id:string,title:string,subtitle:string,category:string,image:string,imageUnavailable?:boolean,url:string,cuisines?:string[]}
@@ -16,8 +16,11 @@ const tips:Record<string,string>={
  'Sajtos Omlett':'Próbáld füstölt sajttal és egy marék rukkolával.',
  'Bundáskenyér':'Fokhagymás tejföllel, lilahagymával és forró teával.'
 }
-const cats=['Mind','Reggeli','Ebéd','Leves','Desszert','Szósz']
-const names=['','reggeli','ebéd','leves','süti','szósz']
+const cats=['Mind','Reggeli','Ebéd','Vacsora','Leves','Desszert','Szósz']
+const names=['','reggeli','ebéd','vacsora','leves','süti','szósz']
+const meals=['Reggeli','Ebéd','Vacsora']
+const dinner=(r:Recipe)=>['Ebéd','Leves'].includes(r.category) ||
+ (r.category==='Reggeli' && !tips[r.title] && /szendvics|sandwich|pirítós|tortilla|tonhal|tojáskrém|muffuletta/i.test(r.title))
 const cuisines=[...new Set(all.flatMap(x=>x.cuisines||[]))].sort((a,b)=>a.localeCompare(b,'hu'))
 const norm=(s:string)=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
 const addr=(s:string)=>s.startsWith('./')?'../'+s.slice(2):s
@@ -73,8 +76,18 @@ function App(){
   show(undefined)
  }
  function home(){leave();reset();window.scrollTo(0,0)}
+ const chooser=useRef<HTMLDialogElement>(null)
+ const [menu,setMenu]=useState('Étkezések')
+ function openMenu(name:string){setMenu(name);chooser.current?.showModal()}
+ function choose(value:string){
+  chooser.current?.close()
+  leave()
+  if(menu==='Étkezések') C(value)
+  else K(value)
+  requestAnimationFrame(()=>document.getElementById('tar')?.scrollIntoView())
+ }
  const breakfast=category==='Reggeli'
- const items=all.filter(r=>(!fav||liked.includes(r.id))&&(category==='Mind'||r.category===category)&&(!tips[r.title]||breakfast||fav||query.trim())&&(!kitchen||r.cuisines?.includes(kitchen))&&norm(query).trim().split(/\s+/).every(w=>norm([r.title,r.subtitle,r.category,...r.cuisines||[]].join(' ')).includes(w)))
+ const items=all.filter(r=>(!fav||liked.includes(r.id))&&(category==='Mind'||(category==='Vacsora'?dinner(r):r.category===category))&&(!tips[r.title]||breakfast||fav||query.trim())&&(!kitchen||r.cuisines?.includes(kitchen))&&norm(query).trim().split(/\s+/).every(w=>norm([r.title,r.subtitle,r.category,...r.cuisines||[]].join(' ')).includes(w)))
  const current=deck[index]
  function draw(list:Recipe[]){
   const a=[...list]
@@ -90,16 +103,22 @@ function App(){
  const rank=(x:Recipe)=>x.imageUnavailable?3:pool.includes(x)&&x!==hero?0:x.image.startsWith('.')?1:2
  const main=items.filter(x=>!tips[x.title]).sort((a,b)=>rank(a)-rank(b)), simple=items.filter(x=>tips[x.title])
  const random=category==='Mind'&&!fav&&!query&&!kitchen?items.filter(x=>x.category==='Ebéd'):items
- const name=names[cats.indexOf(category)]||'recept'
+ const name=names[cats.indexOf(category)]||(kitchen?kitchen.toLowerCase()+' étel':'recept')
+ const mainLinks=<><button onClick={home}><Home/>Kezdőlap</button><button onClick={()=>go()}><BookOpen/>Receptek</button><button aria-haspopup="dialog" onClick={()=>openMenu('Étkezések')}><Utensils/>Étkezések<ChevronDown/></button><button aria-haspopup="dialog" onClick={()=>openMenu('Világ konyhái')}><Globe/>Világ konyhái<ChevronDown/></button><button onClick={()=>go('Mind',true)}><Heart/>Kedvencek {liked.length||''}</button></>
  return <><header><button className="brand" onClick={home}><img src="./mark.webp" alt=""/>Mi fő?</button><label className="finder"><Search/><input placeholder="Recept keresése, pl. gyros" aria-label="Keresés név vagy konyha szerint" type="search" value={query} onChange={e=>{leave();Q(e.target.value)}} onKeyDown={e=>{if(e.key==='Enter')e.currentTarget.blur()}}/></label>
- <nav><button onClick={home}><Home/>Kezdőlap</button><button onClick={()=>go()}><BookOpen/>Receptek</button><button onClick={()=>go('Reggeli')}><Coffee/>Reggeli</button><button onClick={()=>go('Mind',true)}><Heart/>Kedvencek {liked.length||''}</button></nav>
- <button className="mode" aria-label={theme==='dark'?'Világos mód':'Sötét mód'} onClick={()=>T(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun/>:<Moon/>}</button></header>
- {detail?<Detail key={detail.id} r={detail} heart={heart(detail)} back={()=>{leave();requestAnimationFrame(()=>window.scrollTo(0,scroll.current))}}/>:<main>{!query.trim()&&<section className="hero"><div className="lead"><small>Ma az étlapon</small><h1>Mi legyen<br/><em>az ebéd?</em></h1>
+ <nav>{mainLinks}</nav>
+ <button className="mode" aria-label={theme==='dark'?'Világos mód':'Sötét mód'} onClick={()=>T(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun/>:<Moon/>}</button></header><div className="mobile-links">{mainLinks}</div>
+ <dialog className="chooser" aria-labelledby="menu-title" ref={chooser} onClick={e=>{if(e.target===chooser.current)chooser.current.close()}}>
+ <div className="body"><button className="close" aria-label="Bezárás" onClick={()=>chooser.current?.close()}><X/></button>
+ <h2 id="menu-title">{menu}</h2><div className="options">
+ {(menu==='Étkezések'?meals:cuisines).map(v=><button key={v} aria-pressed={menu==='Étkezések'?category===v:kitchen===v} onClick={()=>choose(v)}>{v}</button>)}
+ </div></div></dialog>
+ {detail?<Detail key={detail.id} r={detail} heart={heart(detail)} back={()=>{leave();requestAnimationFrame(()=>window.scrollTo(0,scroll.current))}}/>:<main>{!query.trim()&&!fav&&!kitchen&&category==='Mind'&&<section className="hero"><div className="lead"><small>Ma az étlapon</small><h1>Mi legyen<br/><em>az ebéd?</em></h1>
  <button className="red" onClick={()=>draw(all.filter(r=>r.category==='Ebéd'))}><Shuffle/>Meglepetés ebéd</button></div>
  <a className="cover" href={link(hero)}><Picture r={hero}/><span>{hero.title} <ArrowUpRight/></span></a></section>}
  <section id="tar"><div className="row"><h2>{fav?'Kedvencek':breakfast?'Reggeli választó':'Recepttár'}</h2>
- <select aria-label="Konyha" value={kitchen} onChange={e=>K(e.target.value)}><option value="">Minden konyha</option>{cuisines.map(c=><option key={c}>{c}</option>)}</select></div>
- <div className="row filters">{cats.map(c=><button key={c} aria-pressed={category===c} onClick={()=>C(c)}>{c}</button>)}{random!==items?<button className="spin" onClick={()=>go('Reggeli')}><Coffee/>Reggeli választó</button>:<button className="spin" disabled={!random.length} onClick={()=>draw(random)}><Shuffle/>Meglepetés {name}</button>}</div>
+ {kitchen&&<button className="active-cuisine" onClick={()=>K('')} aria-label={kitchen+' szűrő törlése'}>{kitchen}<X/></button>}</div>
+ <div className="row filters">{cats.map(c=><button key={c} aria-pressed={category===c} onClick={()=>C(c)}>{c}</button>)}{random===items&&<button className="spin" disabled={!random.length} onClick={()=>draw(random)}><Shuffle/>Meglepetés {name}</button>}</div>
  {simple.length>0&&<><h3>Gyors ötletek</h3><div className="ideas">{simple.map(r=><button key={r.id} onClick={()=>draw([r])}>{r.title}<ArrowUpRight/></button>)}</div></>}
  <h3>{main.length} recept</h3><div className="grid">{main.slice(0,limit).map(tile)}</div>
  {main.length>limit&&<button className="more" onClick={()=>N(limit+12)}>További receptek</button>}
