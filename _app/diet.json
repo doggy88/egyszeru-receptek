@@ -1,0 +1,79 @@
+{
+  "sajtos-brokkolis-teszta-11": {
+    "vegetarian": true
+  },
+  "derelye-30": {
+    "vegetarian": true
+  },
+  "gombaporkolt-43": {
+    "vegetarian": true
+  },
+  "grizes-teszta-48": {
+    "vegetarian": true
+  },
+  "lepcsanka-64": {
+    "vegetarian": true
+  },
+  "nudli-76": {
+    "vegetarian": true
+  },
+  "rantott-sajt-90": {
+    "vegetarian": true
+  },
+  "szilvasgomboc-110": {
+    "vegetarian": true
+  },
+  "turogomboc-121": {
+    "vegetarian": true
+  },
+  "vegetarianus-curry-124": {
+    "vegetarian": true,
+    "light": "Csicseriborsó, zöldbab, répa és karfiol egy tálban."
+  },
+  "carrot-coriander-soup-130": {
+    "light": "Sárgarépa és koriander a leves alapja."
+  },
+  "kerteszleves-142": {
+    "light": "Zellerrel, répával és káposztával készülő zöldséges leves."
+  },
+  "zoldsegleves-155": {
+    "light": "Zöldséges leves egy könnyebb étkezéshez."
+  },
+  "alap-tojaskrem-157": {
+    "vegetarian": true
+  },
+  "gyors-amerikai-palacsinta-167": {
+    "vegetarian": true
+  },
+  "tonhal-salata-176": {
+    "light": "Salátaötletek tonhallal, többféle összeállításban."
+  },
+  "brownie-187": {
+    "vegetarian": true
+  },
+  "goffri-199": {
+    "vegetarian": true
+  },
+  "muffin-219": {
+    "vegetarian": true
+  },
+  "palacsinta-223": {
+    "vegetarian": true
+  },
+  "ranch-szosz-244": {
+    "vegetarian": true
+  },
+  "rick-es-morty-szecsuani-szosz-245": {
+    "vegetarian": true
+  },
+  "tartarmartas-246": {
+    "vegetarian": true
+  },
+  "bundaskenyer-248": {
+    "vegetarian": true
+  },
+  "omlett-251": {
+    "vegetarian": true,
+    "light": "Tojásos reggeli kevés vajjal és petrezselyemmel."
+  }
+}

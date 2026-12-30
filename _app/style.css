@@ -109,3 +109,9 @@ nav button[aria-haspopup] svg:last-child{width:14px}
 @media(max-width:760px){nav button[aria-haspopup]{display:none}header button[aria-haspopup]{font-size:13px}header nav{position:static;order:6;width:100%;padding:0;border:0;justify-content:space-between}header nav button[aria-haspopup]{display:flex;flex-direction:row;padding:10px 0}header nav button:not([aria-haspopup]){display:none}.mobile-links{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;z-index:5;background:var(--bg);padding:10px 0 calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}.mobile-links button{font-size:12px;flex-direction:column;gap:4px}.filters button:nth-child(7){grid-column:1/-1}}
 @media(min-width:761px){.mobile-links{display:none}}
 @media(max-width:760px){.mobile-links button[aria-haspopup]{display:none}}
+.dietRow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.dietRow button{border:1px solid var(--line);border-radius:24px;padding:11px 15px;font-size:14px}
+.dietRow button[aria-pressed=true]{color:white;background:#346144;border-color:#346144}
+.dietTag,.reason,.note{display:block;font:14px/1.45 Arial,sans-serif;margin:9px 0 0}
+.dietTag{font-weight:bold;color:var(--red)}
+@media(max-width:420px){.dietRow button{font-size:13px;padding:11px 8px;gap:4px}.dietRow svg{width:16px}}
